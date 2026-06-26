@@ -1,0 +1,26 @@
+idea: calculate student total score and see if at the end they get what gpa ranging from 0 to 4
+
+grading:
+100-90% : A - point: 4
+89.9-80% : B - point: 3
+79.9-70% : C - point: 2
+69.9-60% : D - point: 1
+under 60% : F - point: 0
+
+How:
+Grade point: time the course unit to the grade point. 
+	example:
+		- Math 004z( 3 units - 4 point) : 3 x 4 = 12
+		- CS 002 ( 4 units - 3 point) : 4 x 3 = 12
+			- total point: 12 + 12 = 24
+			- Divide by total unit: 24 / 7 = 3.44 GPA
+	need to know: units and grade points
+
+for multiple semester same method: total of grade points / total units.
+
+Code: using first semester first
+- Ask user how many courses
+- enter name for each course, units, and grade ( it could be percentage or letter)
+- calculate the gpa using the how method
+
+reference: https://www.reddit.com/r/college/comments/ds7v4v/gpa_calculation_guide/
